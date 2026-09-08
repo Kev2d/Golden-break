@@ -31,6 +31,7 @@ add_action('wp_enqueue_scripts', 'keweb_script_enqueue');
 function keweb_theme_setup()
 {
     add_theme_support('menus');
+    add_theme_support('title-tag');
     add_theme_support('post-thumbnails');
     add_theme_support('post-formats', array('aside', 'image', 'video'));
     register_nav_menu('primary', 'Primary Header Navigation');

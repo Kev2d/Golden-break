@@ -2,9 +2,7 @@
 <html <?php language_attributes(); ?>>
 
 <head>
-  <meta name="description" content="<?php echo Custom_Title_Manager::get_description(); ?>">
   <meta charset="utf-8">
-  <title><?php echo Custom_Title_Manager::get_title(); ?></title>
   <link rel="preload" href="<?php echo get_template_directory_uri(); ?>/assets/fonts/Poppins/poppins-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
   <link rel="preload" href="<?php echo get_template_directory_uri(); ?>/assets/fonts/Poppins/poppins-500.woff2" as="font" type="font/woff2" crossorigin="anonymous">
 

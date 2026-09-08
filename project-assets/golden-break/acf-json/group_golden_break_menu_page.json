@@ -1,0 +1,473 @@
+{
+    "key": "group_golden_break_menu_page",
+    "title": "Golden Break Menu",
+    "fields": [
+        {
+            "key": "field_golden_break_menu_intro_tab",
+            "label": "Lehe päis",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "wpml_cf_preferences": 1,
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_golden_break_menu_eyebrow",
+            "label": "Ülapealkiri",
+            "name": "menu_eyebrow",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Lühike tekst pealkirja kohal.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "wpml_cf_preferences": 2,
+            "default_value": "Golden Break",
+            "maxlength": "",
+            "placeholder": "Golden Break",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_golden_break_menu_title",
+            "label": "Pealkiri",
+            "name": "menu_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "67",
+                "class": "",
+                "id": ""
+            },
+            "wpml_cf_preferences": 2,
+            "default_value": "Menüü",
+            "maxlength": "",
+            "placeholder": "Menüü",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_golden_break_menu_description",
+            "label": "Sissejuhatus",
+            "name": "menu_description",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "wpml_cf_preferences": 2,
+            "default_value": "",
+            "maxlength": "",
+            "rows": 3,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_golden_break_menu_content_tab",
+            "label": "Menüü sisu",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "wpml_cf_preferences": 1,
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_golden_break_menu_categories",
+            "label": "Kategooriad",
+            "name": "menu_categories",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Tühje kategooriaid veebilehel ei kuvata.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "wpml_cf_preferences": 1,
+            "layout": "block",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "field_golden_break_menu_category_title",
+            "button_label": "Lisa kategooria",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_golden_break_menu_category_title",
+                    "label": "Kategooria nimi",
+                    "name": "title",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "wpml_cf_preferences": 2,
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "Signatuurid",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_golden_break_menu_categories"
+                },
+                {
+                    "key": "field_golden_break_menu_category_style",
+                    "label": "Kujundus",
+                    "name": "display_style",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "Signatuuride vaates saab igale tootele lisada pildi. Veinivaade kasutab 12 cl ja 75 cl hinnaveerge.",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "wpml_cf_preferences": 1,
+                    "choices": {
+                        "featured": "Signatuurid piltidega",
+                        "cards": "Kokteilikaardid",
+                        "list": "Nimekiri",
+                        "wine": "Veinitabel 12\/75 cl"
+                    },
+                    "default_value": "list",
+                    "return_format": "value",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "ui": 1,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_golden_break_menu_categories"
+                },
+                {
+                    "key": "field_golden_break_menu_category_description",
+                    "label": "Kategooria kirjeldus",
+                    "name": "description",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "wpml_cf_preferences": 2,
+                    "default_value": "",
+                    "maxlength": "",
+                    "rows": 2,
+                    "placeholder": "",
+                    "new_lines": "",
+                    "parent_repeater": "field_golden_break_menu_categories"
+                },
+                {
+                    "key": "field_golden_break_menu_category_groups",
+                    "label": "Alamgrupid",
+                    "name": "groups",
+                    "aria-label": "",
+                    "type": "repeater",
+                    "instructions": "Näiteks „Valge vein“, „Viin“ või „Kohvijoogid“. Kui alapealkirja pole vaja, jäta grupi nimi tühjaks.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "wpml_cf_preferences": 1,
+                    "layout": "block",
+                    "pagination": 0,
+                    "min": 0,
+                    "max": 0,
+                    "collapsed": "field_golden_break_menu_group_title",
+                    "button_label": "Lisa alamgrupp",
+                    "rows_per_page": 20,
+                    "parent_repeater": "field_golden_break_menu_categories",
+                    "sub_fields": [
+                        {
+                            "key": "field_golden_break_menu_group_title",
+                            "label": "Alamgrupi nimi",
+                            "name": "title",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "wpml_cf_preferences": 2,
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "parent_repeater": "field_golden_break_menu_category_groups"
+                        },
+                        {
+                            "key": "field_golden_break_menu_group_items",
+                            "label": "Tooted",
+                            "name": "items",
+                            "aria-label": "",
+                            "type": "repeater",
+                            "instructions": "Tavamenüüs kasuta üldhinda. Veinivaates kasuta 12 cl ja 75 cl hindu.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "wpml_cf_preferences": 1,
+                            "layout": "row",
+                            "pagination": 0,
+                            "min": 0,
+                            "max": 0,
+                            "collapsed": "field_golden_break_menu_item_name",
+                            "button_label": "Lisa toode",
+                            "rows_per_page": 30,
+                            "parent_repeater": "field_golden_break_menu_category_groups",
+                            "sub_fields": [
+                                {
+                                    "key": "field_golden_break_menu_item_image",
+                                    "label": "Pilt",
+                                    "name": "image",
+                                    "aria-label": "",
+                                    "type": "image",
+                                    "instructions": "Kuvatakse signatuuride kujunduses.",
+                                    "required": 0,
+                                    "conditional_logic": [
+                                        [
+                                            {
+                                                "field": "field_golden_break_menu_category_style",
+                                                "operator": "==",
+                                                "value": "featured"
+                                            }
+                                        ]
+                                    ],
+                                    "wrapper": {
+                                        "width": "25",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "wpml_cf_preferences": 1,
+                                    "return_format": "array",
+                                    "library": "all",
+                                    "min_width": "",
+                                    "min_height": "",
+                                    "min_size": "",
+                                    "max_width": "",
+                                    "max_height": "",
+                                    "max_size": "",
+                                    "mime_types": "jpg, jpeg, png, webp, avif",
+                                    "preview_size": "medium",
+                                    "parent_repeater": "field_golden_break_menu_group_items"
+                                },
+                                {
+                                    "key": "field_golden_break_menu_item_name",
+                                    "label": "Nimi",
+                                    "name": "name",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "50",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "wpml_cf_preferences": 2,
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "Golden Break",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_golden_break_menu_group_items"
+                                },
+                                {
+                                    "key": "field_golden_break_menu_item_price",
+                                    "label": "Hind",
+                                    "name": "price",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "Euro märk lisatakse automaatselt.",
+                                    "required": 0,
+                                    "conditional_logic": [
+                                        [
+                                            {
+                                                "field": "field_golden_break_menu_category_style",
+                                                "operator": "!=",
+                                                "value": "wine"
+                                            }
+                                        ]
+                                    ],
+                                    "wrapper": {
+                                        "width": "25",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "wpml_cf_preferences": 1,
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "9",
+                                    "prepend": "",
+                                    "append": "€",
+                                    "parent_repeater": "field_golden_break_menu_group_items"
+                                },
+                                {
+                                    "key": "field_golden_break_menu_item_description",
+                                    "label": "Kirjeldus",
+                                    "name": "description",
+                                    "aria-label": "",
+                                    "type": "textarea",
+                                    "instructions": "Kokteili koostisosad või toote täpsustus.",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "50",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "wpml_cf_preferences": 2,
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "rows": 2,
+                                    "placeholder": "Gin, passion, sidrun",
+                                    "new_lines": "",
+                                    "parent_repeater": "field_golden_break_menu_group_items"
+                                },
+                                {
+                                    "key": "field_golden_break_menu_item_glass_price",
+                                    "label": "12 cl hind",
+                                    "name": "glass_price",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "Kasuta veinivaates.",
+                                    "required": 0,
+                                    "conditional_logic": [
+                                        [
+                                            {
+                                                "field": "field_golden_break_menu_category_style",
+                                                "operator": "==",
+                                                "value": "wine"
+                                            }
+                                        ]
+                                    ],
+                                    "wrapper": {
+                                        "width": "25",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "wpml_cf_preferences": 1,
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "8",
+                                    "prepend": "",
+                                    "append": "€",
+                                    "parent_repeater": "field_golden_break_menu_group_items"
+                                },
+                                {
+                                    "key": "field_golden_break_menu_item_bottle_price",
+                                    "label": "75 cl hind",
+                                    "name": "bottle_price",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "Kasuta veinivaates.",
+                                    "required": 0,
+                                    "conditional_logic": [
+                                        [
+                                            {
+                                                "field": "field_golden_break_menu_category_style",
+                                                "operator": "==",
+                                                "value": "wine"
+                                            }
+                                        ]
+                                    ],
+                                    "wrapper": {
+                                        "width": "25",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "wpml_cf_preferences": 1,
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "30",
+                                    "prepend": "",
+                                    "append": "€",
+                                    "parent_repeater": "field_golden_break_menu_group_items"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-menu.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [
+        "the_content"
+    ],
+    "active": true,
+    "description": "Editable content for the dedicated Golden Break menu page.",
+    "show_in_rest": 0,
+    "acfml_field_group_mode": "advanced",
+    "modified": 1786536000
+}

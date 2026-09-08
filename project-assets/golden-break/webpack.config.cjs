@@ -55,6 +55,12 @@ module.exports = {
             safelist: [
               ...purgecssWordpress.safelist, // Include WordPress safelisted classes
               'menu-item', // Add additional custom classes if needed
+              'menu-page__category--featured',
+              'menu-page__category--cards',
+              'menu-page__category--list',
+              'menu-page__category--wine',
+              'menu-page__item--has-image',
+              'menu-page__item--no-image',
             ],
           });
 

@@ -14,8 +14,6 @@ $theme_includes = [
   'classes/get-svg.php',
   'classes/theme-config.php',
   'classes/svgrenderer.php',
-  'classes/custom-document-title-manager.php',
-  'classes/seo-meta-manager.php',
   'walkers/primary-nav-walker.php',
 ];
 
