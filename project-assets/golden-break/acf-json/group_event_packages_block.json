@@ -1,0 +1,35 @@
+{
+  "key": "group_event_packages_block",
+  "title": "Event Packages Block",
+  "fields": [
+    {
+      "key": "field_event_packages_accordion",
+      "label": "Event Packages Block",
+      "name": "",
+      "aria-label": "",
+      "type": "accordion",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {"width": "", "class": "", "id": ""},
+      "wpml_cf_preferences": 1,
+      "open": 0,
+      "multi_expand": 0,
+      "endpoint": 0
+    },
+    {"key":"field_event_packages_intro","label":"Section Title","name":"intro","type":"textarea","wpml_cf_preferences":2,"new_lines":"","rows":3},
+    {"key":"field_event_packages_packages","label":"Packages","name":"packages","type":"repeater","layout":"block","min":0,"max":3,"button_label":"Add Package","sub_fields":[
+      {"key":"field_event_package_title","label":"Title","name":"title","type":"text","wpml_cf_preferences":2},
+      {"key":"field_event_package_meta","label":"Price, group size and duration","name":"meta","type":"text","wpml_cf_preferences":2},
+      {"key":"field_event_package_description","label":"First description paragraph","name":"description","type":"textarea","wpml_cf_preferences":2,"new_lines":"","rows":4},
+      {"key":"field_event_package_secondary_description","label":"Second description paragraph","name":"secondary_description","type":"textarea","wpml_cf_preferences":2,"new_lines":"","rows":4},
+      {"key":"field_event_package_includes_title","label":"Includes title","name":"includes_title","type":"text","wpml_cf_preferences":2},
+      {"key":"field_event_package_features","label":"Included items","name":"features","type":"repeater","layout":"table","sub_fields":[{"key":"field_event_package_feature_item","label":"Item","name":"item","type":"text","wpml_cf_preferences":2}]},
+      {"key":"field_event_package_note","label":"Note","name":"note","type":"text","wpml_cf_preferences":2},
+      {"key":"field_event_package_link","label":"Enquiry link","name":"link","type":"link","return_format":"array","wpml_cf_preferences":1}
+    ]}
+  ],
+  "location":[[{"param":"block","operator":"==","value":"acf/event-packages-block"}]],
+  "active":true,
+  "show_in_rest":0
+}

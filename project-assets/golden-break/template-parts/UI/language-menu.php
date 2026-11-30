@@ -1,6 +1,6 @@
 <?php
 // Fetch the languages
-$languages = function_exists('icl_get_languages') ? icl_get_languages('skip_missing=1&orderby=code') : array();
+$languages = function_exists('icl_get_languages') ? icl_get_languages('skip_missing=1&orderby=custom&order=asc') : array();
 
 if (!empty($languages) && count($languages) > 1) :
     // Find the active language

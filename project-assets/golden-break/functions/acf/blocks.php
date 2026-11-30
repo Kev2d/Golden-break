@@ -75,6 +75,14 @@ function golden_break_register_acf_blocks()
             'keywords' => array('price', 'pricing', 'cards'),
         ),
         array(
+            'name' => 'event-packages-block',
+            'title' => __('Event Packages Block', 'golden-break'),
+            'description' => __('Detailed event-package cards.', 'golden-break'),
+            'render_template' => 'acf-blocks/event-packages-block.php',
+            'icon' => 'tickets-alt',
+            'keywords' => array('events', 'packages', 'pricing'),
+        ),
+        array(
             'name' => 'price-table-block',
             'title' => __('Price Table Block', 'golden-break'),
             'description' => __('A detailed pricing table.', 'golden-break'),
